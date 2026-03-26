@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Hospital Management System</string>
+    <string name="title_hospital_system">Hospital Information System</string>
+    <string name="search_hint">Search departments...</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="available_services">Available Services</string>
+    <string name="book_appointment">Book Appointment</string>
+    <string name="department_icon">Department Icon</string>
+</resources>
